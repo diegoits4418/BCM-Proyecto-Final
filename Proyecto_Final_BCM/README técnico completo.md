@@ -570,7 +570,7 @@ REGLAS FINALES DE RESPUESTA
 - No agregues requisitos, etapas o procedimientos que no estén respaldados por la información disponible.
 ```
 
-## Anexo B. System Prompt del agente de Google Sheets.
+## ## Anexo B. System Prompt del agente de Google Sheets
 
 Transcripción íntegra del `System Message` configurado en `AI Agent1`, incluida en el PDF de referencia.
 
