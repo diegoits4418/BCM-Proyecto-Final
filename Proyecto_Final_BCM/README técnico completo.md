@@ -478,7 +478,7 @@ Alcance: este proyecto es un prototipo funcional documentado con información fi
 
 ---
 
-## Anexo A. System Prompt del asistente conversacional
+## Anexo A. System Prompt del asistente conversacional.
 
 Transcripción íntegra del `System Message` configurado en `AI Agent`, incluida en el PDF de referencia.
 
