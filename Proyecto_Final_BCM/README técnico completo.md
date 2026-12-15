@@ -3,7 +3,7 @@
 ## Archivos de la entrega
 
 - `Proyecto_Final_BCM.pdf`: informe integral del proyecto, con las pruebas y capturas incorporadas.
-- `workflow-agente-rag-bcm.json`: workflow final exportado de n8n, sin cambios.
+- `BCM - Proyecto Final - Agente Inteligente.json`: workflow final exportado de n8n, sin cambios.
 - `capturas/`: las 18 figuras utilizadas en el informe, en archivos individuales.
 - `README.md`: documentación del proyecto, con pruebas, referencias visuales y System Prompts completos.
 
@@ -570,7 +570,7 @@ REGLAS FINALES DE RESPUESTA
 - No agregues requisitos, etapas o procedimientos que no estén respaldados por la información disponible.
 ```
 
-## ## Anexo B. System Prompt del agente de Google Sheets
+## Anexo B. System Prompt del agente de Google Sheets
 
 Transcripción íntegra del `System Message` configurado en `AI Agent1`, incluida en el PDF de referencia.
 
